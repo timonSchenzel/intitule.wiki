@@ -1,9 +1,9 @@
 # class Intitule
 
 - [make(color, value)](#makecolor-value)
-- [registerColors(colors)](#registercolorsccolors)
-- [bindAnsiColor(colorName, ansiColor)](#bindansicolorcolorname-ansiColor)
-- [registerColor(colorName, colorValue)](#registercolorcolorname-colorValue)
+- [registerColors(colors)](#registercolorscolors)
+- [bindAnsiColor(colorName, ansiColor)](#bindansicolorcolorname-ansicolor)
+- [registerColor(colorName, colorValue)](#registercolorcolorname-colorvalue)
 - [style(properties, styling)](#styleproperties-styling)
 - [applyTheme(theme)](#applythemetheme)
 - [diff(actual, expected)](#diffactual-expected)
