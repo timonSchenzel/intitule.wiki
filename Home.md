@@ -1,1 +1,2 @@
-Welcome to the intitule wiki!
+- [API documentation](https://github.com/timonSchenzel/intitule/wiki/API)
+- [Customize highlighting](https://github.com/timonSchenzel/intitule/wiki/Customize-highlighting)
